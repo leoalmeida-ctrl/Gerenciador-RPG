@@ -1,11 +1,18 @@
-# Sample Snack app
+# Gerenciador-de-fichas-de-RPG 🎲
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Aplicativo mobile desenvolvido em React Native no snack da expo para gestão de fichas de personagens de RPG, com integração de Inteligência Artificial Generativa.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## ✨ Funcionalidades
+- **Criação de Personagens:** Cadastro com nome do herói, jogador, atributos, aparência e habilidades.
+- **IA Generativa:** Geração automática de retratos dos personagens via API Pollinations.ai (Stable Diffusion) baseada na descrição física.
+- **Gestão de Inventário:** Listagem dinâmica com busca e remoção de fichas.
+- **Multimédia:** Opção de usar fotos da galeria ou câmara para o perfil do herói.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 🚀 Tecnologias Utilizadas
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/)
+- [Pollinations.ai](https://pollinations.ai/) (IA para imagens)
+- [React Navigation](https://reactnavigation.org/)
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 👨‍💻 Desenvolvedor
+Projeto desenvolvido por **Leonardo Almeida** para a disciplina de Computação Móvel.
